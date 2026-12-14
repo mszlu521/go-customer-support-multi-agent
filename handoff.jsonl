@@ -1,0 +1,1 @@
+{"SessionID":"s-1","UserID":"u-1","Tenant":"shop-a","Intent":"order","Summary":"订单物流待处理；已授权的订单事实见引用。","Facts":[{"Key":"O-1001","Field":"Status","Value":"shipping"},{"Key":"O-1001","Field":"Tracking","Value":"SF123"}],"AllowedActions":["read_owned_order"]}
